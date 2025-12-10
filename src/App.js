@@ -1,24 +1,39 @@
-import logo from './logo.svg';
 import './App.css';
+import  {BrowserRouter, Routes, Route} from 'react-router-dom'
+import NavBar from './components/NavBar';
+import Home from './components/Home';
+import AddUser from './components/AddUser';
+import ViewUser from './components/ViewUser';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    //creating roots element for achieve routing 
+    <BrowserRouter>
+      <div>
+        {/* adding nav bar globally */}
+        <NavBar></NavBar>
+
+        <Routes>
+            {/* adding home component by default  */}
+            <Route path='/' element={<Home />}></Route>
+
+            <Route path='/addUser' element={<AddUser></AddUser>}></Route>
+            <Route path='/ViewUser/:id' element={<ViewUser />}></Route>
+
+
+        </Routes>
+
+
+
+
+      </div>
+    
+    
+    
+    
+    </BrowserRouter>
+   
   );
 }
 

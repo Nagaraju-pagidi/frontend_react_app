@@ -1,0 +1,59 @@
+#table-div{
+
+    padding: 30px;
+
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.styled-table thead {
+  background: #007bff;
+  color: white;
+  text-align: left;
+  font-weight: bold;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 15px 20px;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.styled-table tbody tr:hover {
+  background: #f1f5ff;
+}
+
+.highlight {
+  background: #f9f9f9;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: white;
+}
+
+.status.active {
+  background: #28a745;
+}
+
+.status.pending {
+  background: #ffc107;
+  color: #222;
+}
+
+.status.inactive {
+  background: #dc3545;
+}
